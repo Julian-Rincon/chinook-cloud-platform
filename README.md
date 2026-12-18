@@ -222,4 +222,4 @@ Juan Hurtado, David Martinez and **Julián Rincón** (B.Sc. Computer Science & A
 ---
 
 <!-- julian-rincon-footer -->
-<p align="center"><sub>Built by <b>Julián Rincón</b> (team project with Juan Hurtado and David Martinez) · <a href="https://julian-rincon.github.io/#p-chinook">Portfolio</a> · <a href="https://www.linkedin.com/in/julian-esteban-rinc%C3%B3n-rodr%C3%ADguez-1a05501b7/">LinkedIn</a> · <a href="https://github.com/Julian-Rincon">GitHub</a></sub></p>
+<p align="center"><sub>Built by <b>Julián Rincón</b> (team project with Juan Hurtado and David Martinez) · <a href="https://julian-rincon.github.io/#p-chinook">Portfolio</a> · <a href="https://www.linkedin.com/in/julianrinconr/">LinkedIn</a> · <a href="https://github.com/Julian-Rincon">GitHub</a></sub></p>
